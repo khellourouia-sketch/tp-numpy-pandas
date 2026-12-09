@@ -1,0 +1,13 @@
+plant,irrigation,height_cm,fruits,weight_g,weight_per_fruit
+T6,High,44,8,225,28.12
+T12,High,42,8,215,26.88
+T3,High,41,7,210,30
+T9,High,39,7,200,28.57
+T5,Medium,37,6,175,29.17
+T4,Low,25,2,166.8181818,83.41
+T8,Medium,34.72727273,5,165,33
+T2,Medium,35,5,160,32
+T11,Medium,34,4,150,37.5
+T7,Low,30,3,120,40
+T1,Low,28,3,110,36.67
+T10,Low,27,2,105,52.5
